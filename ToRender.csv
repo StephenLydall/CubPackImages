@@ -1,1 +1,11 @@
 FullCode,ExpectedFileName,Exists,ToRender
+"R03,IB015,IB026",r03_ib015_ib026.png,False,True
+"R03,IB027,IB059",r03_ib027_ib059.png,False,True
+"R04,IB009,IB015",r04_ib009_ib015.png,False,True
+"R04,AD002",r04_ad002.png,False,True
+"R03,IB015,IB057",r03_ib015_ib057.png,False,True
+"R03,IB039,IB040,IB052,IB053,IB054",r03_ib039_ib040_ib052_ib053_ib054.png,False,True
+"R03,IB022,IB024",r03_ib022_ib024.png,False,True
+"R03,IB053",r03_ib053.png,False,True
+"R04,IB008",r04_ib008.png,False,True
+"R04,IB059",r04_ib059.png,False,True
